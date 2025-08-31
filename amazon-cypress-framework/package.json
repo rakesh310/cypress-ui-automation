@@ -1,0 +1,13 @@
+{
+  "name": "amazon-cypress-framework",
+  "version": "1.0.0",
+  "description": "Cypress UI Automation for Amazon Login Page",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.5.0",
+    "dotenv": "^16.4.5"
+  }
+}
